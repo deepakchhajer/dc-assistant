@@ -3,7 +3,7 @@
 <p align="center"><b>Every file in its place.</b><br>A free Android file manager that sorts, finds and locks the files on your phone.<br>Built by <b>Deepak Chhajer</b>.</p>
 
 <p align="center">
-  <a href="https://github.com/deepakchhajer/dc-assistant/releases/latest/download/DC-Assistant.apk"><b>Download for Android</b></a> ·
+  <a href="https://github.com/deepakchhajer/dc-assistant/raw/main/DC-Assistant.apk"><b>Download for Android</b></a> ·
   <a href="https://deepakchhajer.github.io/dc-assistant/">Home page</a> ·
   <a href="https://deepakchhajer.github.io/dc-assistant/privacy.html">Privacy</a> ·
   <a href="CHANGELOG.md">What's new</a>
@@ -47,7 +47,7 @@ These use sample files.
 
 ## Install
 
-1. On your phone, download [`DC-Assistant.apk`](https://github.com/deepakchhajer/dc-assistant/releases/latest/download/DC-Assistant.apk) and open it. It needs Android 8 or newer.
+1. On your phone, download [`DC-Assistant.apk`](https://github.com/deepakchhajer/dc-assistant/raw/main/DC-Assistant.apk) and open it. It needs Android 8 or newer.
 2. Android may ask you to allow installs from your browser.
 3. Open DC Assistant and turn on **Allow access to manage all files**.
 
