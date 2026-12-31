@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icon.png" width="96" alt="DC Assistant icon"></p>
-<h1 align="center">DC Assistant</h1>
-<p align="center"><b>Every file in its place.</b><br>A free Android file manager that sorts, finds and locks the files on your phone.<br>Built by <b>Deepak Chhajer</b>.</p>
+<h1 align="center">DC Assistant: Android file manager and private vault</h1>
+<p align="center"><b>Every file in its place.</b><br>A free Android file manager that sorts, finds and locks the files on your phone.<br>Built by <a href="https://deepakchhajer.github.io/deepak-portfolio/"><b>Deepak Chhajer</b></a>.</p>
 
 <p align="center">
   <a href="https://github.com/deepakchhajer/dc-assistant/raw/main/DC-Assistant.apk"><b>Download for Android</b></a> ·
