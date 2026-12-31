@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-look="folders">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DC Assistant: free Android file manager, organiser and private vault</title>
+<meta name="description" content="DC Assistant is a free Android file manager. It sorts files into folders, makes PDFs, reads text from photos, and locks private files in an encrypted vault. No ads, no account, no tracking.">
+<link rel="canonical" href="https://deepakchhajer.github.io/dc-assistant/">
+<meta property="og:title" content="DC Assistant: every file in its place"><meta property="og:description" content="Free Android file manager, organiser and private vault. No ads, no account, no tracking."><meta property="og:image" content="https://deepakchhajer.github.io/dc-assistant/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="w"><img src="logo.svg" alt=""><b>DC Assistant</b><nav><a href="privacy.html">Privacy</a><a href="https://github.com/deepakchhajer/dc-assistant">GitHub</a></nav></header>
+<main>
+<div class="w hero">
+  <div>
+    <h1>Every file in its place.</h1>
+    <p class="big">DC Assistant sorts, finds and locks the files on your Android phone. Free, with no ads and no account.</p>
+    <a class="get" href="https://github.com/deepakchhajer/dc-assistant/releases/latest/download/DC-Assistant.apk">Download for Android</a>
+    <p class="sub">Version 4.0, 8 MB, Android 8 or newer</p>
+    <fieldset id="looks"><legend>It comes in five looks. Try one:</legend>
+      <label class="pick"><input type="radio" name="look" value="folders" checked><span>Folders</span></label>
+      <label class="pick"><input type="radio" name="look" value="notebook"><span>Notebook</span></label>
+      <label class="pick"><input type="radio" name="look" value="keypad"><span>Keypad phone</span></label>
+      <label class="pick"><input type="radio" name="look" value="truck"><span>Truck art</span></label>
+      <label class="pick"><input type="radio" name="look" value="simple"><span>Big and simple</span></label>
+    </fieldset>
+  </div>
+  <div class="phone"><div id="shots">
+    <img class="on" data-l="folders" src="screenshots/look-folders.webp" alt="DC Assistant home screen in the Folders look">
+    <img data-l="notebook" src="screenshots/look-notebook.webp" alt="" loading="lazy">
+    <img data-l="keypad" src="screenshots/look-keypad.webp" alt="" loading="lazy">
+    <img data-l="truck" src="screenshots/look-truck.webp" alt="" loading="lazy">
+    <img data-l="simple" src="screenshots/look-simple.webp" alt="" loading="lazy">
+  </div></div>
+</div>
+<section class="w"><h2>You see the plan before anything moves</h2>
+  <div class="duo">
+    <figure><img src="screenshots/organise.webp" alt="Plan to move 148 files into 5 folders" loading="lazy"><h3>Sort the mess</h3><p>Loose files go into folders you already have. It asks what to name new ones, and every move can be undone.</p></figure>
+    <figure><img src="screenshots/vault.webp" alt="Private vault with three locked files" loading="lazy"><h3>Lock what's private</h3><p>Put ID scans and papers in a vault encrypted with AES-256, opened by your PIN or fingerprint.</p></figure>
+    <figure><img src="screenshots/laptop.webp" alt="Address and code for sending files to a laptop" loading="lazy"><h3>Send to a laptop</h3><p>Open an address in the laptop's browser and copy files over your own Wi-Fi. Nothing to install there.</p></figure>
+  </div>
+</section>
+<section class="w"><h2>Small jobs it does well</h2>
+  <ul class="more">
+    <li><b>Scan and sign.</b> Turn paper into a PDF and add your signature.</li>
+    <li><b>Fit a form's limit.</b> Get a photo or PDF under 200 KB.</li>
+    <li><b>Copy text from photos</b> in English, Hindi and Gujarati.</li>
+    <li><b>Search inside files,</b> not only their names.</li>
+    <li><b>Free up space.</b> Find duplicates, big files and old downloads.</li>
+    <li><b>Spot fake files,</b> such as an app posing as a wedding card or challan.</li>
+    <li><b>Share without location.</b> Remove where a photo was taken.</li>
+    <li><b>Hand over safely.</b> Show chosen photos with the phone locked.</li>
+  </ul>
+</section>
+<section class="w"><div class="safe"><h2>Your files stay on your phone</h2><div>
+  <p>There is no server, no account, no ads and no tracking. Search and text reading happen on the phone itself.</p>
+  <p>It needs access to all files so that it can show and sort them. It uses the network only to send files to your laptop, and only when you start it.</p>
+  <p>The vault PIN can't be reset, and removing the app deletes what's in the vault. Take your files out first.</p>
+  <p><a href="privacy.html">Read the privacy page</a></p></div></div>
+</section>
+<section class="w" id="install"><h2>Install it</h2>
+  <ol><li>On your phone, download <a href="https://github.com/deepakchhajer/dc-assistant/releases/latest/download/DC-Assistant.apk">DC-Assistant.apk</a> and open it.</li><li>Android will ask to allow installs from your browser. Allow it.</li><li>Open DC Assistant and turn on access to manage all files.</li></ol>
+  <p class="sub">It isn't on the Play Store, so Play Protect may ask you to confirm. Pictures on this page use sample files.</p>
+</section>
+</main>
+<footer class="w">Built by <a href="https://github.com/deepakchhajer">Deepak Chhajer</a>. <a href="https://github.com/deepakchhajer/dc-assistant/issues">Report a problem</a></footer>
+<script>
+document.getElementById('looks').addEventListener('change',e=>{
+  const v=e.target.value;document.documentElement.dataset.look=v;
+  document.querySelectorAll('#shots img').forEach(i=>{const on=i.dataset.l==v;i.classList.toggle('on',on);i.alt=on?'DC Assistant home screen in the '+e.target.nextSibling.textContent+' look':''});
+});
+</script>
+</body></html>
